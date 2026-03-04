@@ -1,3 +1,4 @@
+//labeled loop da lista
 public class Main {
     public static void main(String[] args) {
         labeledLoop: for (int j = 0; j < 5; j++) {
