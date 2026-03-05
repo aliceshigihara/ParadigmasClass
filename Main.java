@@ -1,12 +1,12 @@
 public class Main {
-    public static void main(String[] args) {
-        labeledLoop: for (int j = 0; j < 5; j++) {
-            for (int i = 2; i < 5; i++) {
-                if ( i % 2 == 0 ) {
-                    System.out.println("é par");
-                    break labeledLoop;
-                }
-            }
+   public static void main(String[] args) {
+       labeledLoop: for (int j = 6; j > 0; j--) {
+           for (int i = 0; i < 5; i++) {
+               if ( j == 2 && i == 4) {
+                   System.out.println("Achamos i = 4 e j = 2");
+                   break labeledLoop;
+               } 
+           } 
         }
     }
-}
+} 
